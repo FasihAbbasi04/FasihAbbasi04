@@ -53,7 +53,7 @@ Two durable LangGraph graphs with interrupts, three MCP servers, six retrieval v
 <tr>
 <td colspan="2" valign="top">
 
-### 🧠 [NeuroLens](https://github.com/bobmediamarketing-glitch/FYP) · Final Year Project (FAST-NUCES, S26-022-R)
+### 🧠 [NeuroLens](https://github.com/FasihAbbasi04/NeuroLens) · Final Year Project (FAST-NUCES, S26-022-R)
 **Smartphone screening for Parkinson's and Alzheimer's disease from six short drawing tasks**
 
 A full system, not just a model: a mobile app guides the user through consent, calibration and six drawing tasks; a FastAPI server runs quality checks, feature extraction and the models; results come back with SHAP explanations that name the movement features behind each prediction. Works with an ordinary finger on a phone screen, with no scanner, stylus or pressure sensor.
