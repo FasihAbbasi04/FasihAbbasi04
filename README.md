@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1B4F8A,0D1F3C&height=190&section=header&text=Fasih%20Shahid&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20Systems%20%C2%B7%20LLM%20Evaluation&descAlignY=56&descColor=A8D8F8" />
+<img src="assets/banner.svg" width="100%" alt="Fasih Shahid · AI Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fasih-shahid-53b194360)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fasihshahid177@gmail.com)
@@ -116,6 +116,6 @@ A full system, not just a model: a mobile app guides the user through consent, c
 
 **Let's build something reliable together.** &nbsp;·&nbsp; 📬 [fasihshahid177@gmail.com](mailto:fasihshahid177@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1B4F8A,0D1F3C&height=90&section=footer" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
